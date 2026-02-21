@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPTES SANTA15</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+text-align:center;
+color:white;
+background:radial-gradient(circle at bottom,#1b2735,#090a0f);
+overflow:hidden;
+}
+
+/* bintang galaxy */
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background-image:
+radial-gradient(white 1px, transparent 1px),
+radial-gradient(white 2px, transparent 2px);
+background-size:50px 50px,100px 100px;
+animation:starsMove 60s linear infinite;
+z-index:-1;
+}
+
+@keyframes starsMove{
+from{background-position:0 0,0 0;}
+to{background-position:1000px 1000px,500px 500px;}
+}
+
+/* container */
+.container{
+margin-top:120px;
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:15px;
+display:inline-block;
+box-shadow:0 0 25px rgba(255,255,255,0.3);
+}
+
+/* ANIMASI TULISAN */
+.judul{
+font-size:20px;
+font-weight:bold;
+animation:gerak 3s ease-in-out infinite alternate,
+glow 1.5s infinite alternate;
+}
+
+/* geser kiri kanan */
+@keyframes gerak{
+from{transform:translateX(-10px);}
+to{transform:translateX(10px);}
+}
+
+/* efek neon */
+@keyframes glow{
+from{text-shadow:0 0 10px #00c6ff;}
+to{text-shadow:0 0 20px #00c6ff, 0 0 30px #0072ff;}
+}
+
+/* tombol */
+.tombol{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+border-radius:10px;
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+.tombol:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00c6ff;
+}
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/ID_VIDEO?autoplay=1&loop=1&playlist=iRYJfZySrzci3fOQ"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+.admin{
+margin-top:25px;
+color:#ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<div class="judul">
+HALLO MEMBER MEMBER, YANG INGIN OPTES KE SANTA15 BISA PENCET LINK DI BAWAH INI YA
+</div>
+
+<a href="https://chat.whatsapp.com/KA62tYyt8AxEainrmxOBS4?mode=gi_t"
+target="_blank"
+class="tombol">
+pencet sini
+</a>
+
+<div class="admin">
+Nomor Admin: 085811714284
+</div>
+
+</div>
+
+</body>
+</html>
